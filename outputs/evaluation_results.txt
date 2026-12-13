@@ -1,0 +1,5 @@
+Dice: 0.7023
+IoU: 0.6146
+Precision: 0.6772
+Recall: 0.7548
+Images evaluated: 239
